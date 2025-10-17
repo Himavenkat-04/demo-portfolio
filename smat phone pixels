@@ -1,0 +1,20 @@
+smart phones 375px to 436px
+SX 436px to 576Dx
+sm 576px to 768px
+md 768px to 992px
+1g 992px to 1280px,1366px
+xl 1355px to 1586px
+xxl 1586px and above
+
+
+
+syntax:- to write code in css
+@media (screensize){
+    selector{
+        property :value;
+        property :value
+    }
+}
+screensize max-width,min-width
+max-width:768px the screen size will be selected form 0px to 768px
+min-width:578px, the screen size will be selected from 576px andabove.
