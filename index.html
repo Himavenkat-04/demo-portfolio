@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 30px;
+       } 
+       .logo-parent{
+            width: 10%;
+       }
+       .navbar-links{
+        width: 70%;
+        display: flex;
+        justify-content: space-evenly;
+       }
+       .navbar-links a{
+            color: black;
+            text-decoration: none;
+            font-size: 1.3rem;
+       }
+       .lets-talk{
+        background-color: black;
+        color: white;
+        padding: 10px;
+        width: 8%;
+        text-decoration: none;
+        text-align: center;
+        border-radius: 25px;
+       }
+       .lets-talk:hover{
+        background-color: white;
+        color: black;
+        border: 1px solid black;
+       }
+       .web-developer-container{
+        font-family: sans-serif;
+        background-color: #00ffff22;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding:2% 5%;
+       }
+       .web-developer{
+        width: 40%;
+       }
+       .web-developer h1{
+        font-size: 2.3rem;
+       }
+       .web-developer p{
+        text-align: justify;
+       }
+       .my-profile{
+        width: 40%;
+       }
+       .web-developer-links a{
+        background-color:cadetblue;
+        color: white;
+        padding: 10px 15px;
+        text-decoration: none;
+        border-radius: 25px; 
+        margin:0px 10px ;
+       }
+       .web-developer-links a:hover{
+        background-color: black;
+        color: white;
+       }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="" class="logo-parent">
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAAe1BMVEX////wsxzvrwDvrQDvsAD54LH//vrwsRDwsQrwshX+/Pb7683zxGH///399eX99+v658P21JL1z4P42qL20oz426jzwln66Mf55LvywFH88Nr77dP1zHrxuTb55Lz315nxtib0yW/yvUnxuz7zxF/0ynTxuDL10Ib0xml5RpnHAAAG7klEQVR4nO2a2ZqDKBCFI5AoSdrsu+ls3Wnf/wlH2wIVAXH6bub8V/kSSzhQVAGV0QgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD437Dcz0v2k57nzsdVln/l2e2YDm4j/bxlj3mercbnwbaL5Wb9mM+z7fgy2LZizOMS5lW4fAjORFI8lwjGxfdhQAOzTDZt888Btuefe2lbGCeMcb4f982DjTGLSoTbdnKTPImaJDzafIS9fnc3bGMmVtMw2+OVJ7Jty9aLMNsGvQp3QkQdJEvGAS//jJjsGgu2CbC9vLnFNuHbcG0VPQoXT95t5hd+6puK6dzWxxJ27V3MmctWRAMXpF/hjMUOgYXPCH9TqUyctpL7l+PibXEcbRviAg2FXJRwq8JxcwJlUjzXXBj+bs6ak9CxjbzdTIVp2xppvh6i8LypsEWOYy0w4fy0Lh5bn3ijMb50vvdS28aMP7PC9mfPGmHHI3FRC5SMv7LbZrOdC15P6zCJbupOJvwx018fcq41cleCS5nWx7+WevguGdMancMzlUqg5Kejdq7zTx3zBjqqq6H6fY92jF7MlXYpHRHqrjrJT+2gMq1DCHdE/pMaBPZqr/TJqrb9t/m/yZ4akqKb4D9VFkhyq+1ajQ7vJpWLJBeQL6vtRg0fv3V+S9+qUzIwIXtYUkMysg11GpNEPrP8ela2zObF0ytJ5Dvbr8q/7V58orETP0PEWCE/k9Ke9hbUkrzaukESrAILb1M+nFgmIqNZ4o6t4VMNz/DdTRsVR52xRMUhS0/0T65YsqAHLJsbz08VE4pDLDSepssKczSf9J7uWlBsq1mM951fvqtpSL6dtpRo5b3zy616qzw5bWdq/AJX4pizEjPjL5xdqFEr0XTjD1pJwrOte0mHh5ADc8+2Lq/8lAWeUhy7tl01lMwWCxQbeuZofH+oXsl8sWBJza6M79NqZOO5x5biWPLwPNPAoZDGyesJU2opM77fst5pGI3IGZ9md2jUvCdQcoDI90zjlXaFlbNY1liTaq12oulJ9jq4Dpniw/o189rSWg2MpnaFlJSEf3O0EtZeRvaptbZr9pIGzR1nSmZkG7avsSukQMPcO+tmL9sRZSJCRocyitnLyncSfyZQvTMDgLeXhsKzvf3q/frTgVcYO08KNP5LAAopzNgSVStMuHNUeAuKwQrXtaBJWtH20j8pjEPmn84Ef1Ko2u+GtOJoIPx3gtS+8CUap5fSGvZvOimI/0khvaPby2/m2k/XUEL2Xxl92lPKtYrhvnSoPcyfUjSObCHt8TD/fbpHYpWuOqmuDSVN856W8nDi77Owjo7rabvCEy1541t9srGdmRSU0zq7uRbvahjextcq1XmHcE6rNWxj6lBIqc5QstT3Gj6J44BQc3bsh2hb7XVxWkI9SdPsjqmQAoG5qZnVEt2pUu3azflp8qC9S+ct6oDrub9fBSVcjeu+NJLWubrUNyXurb06ebmjqboEYB1Ho5OX5wivLgFCj8AuheqcFhl9OOt7eu7cUhypD8zZhzdFsu7e5dJ38h7tY6t7OXEpJGePki/jh4ZE50IjB3BcNRUTJdzT8PTfnoxWagp9wa6J81afvD1i5jGsvpC23iT9vlQNjz1j/CgftW3O1STGV6tEdRMXB8YZX92CJiJiZvW0IdG12NUJLnlZZilXOcd+CZDTVVQcWfKdGpzQZDjyKdRxM5FGxFvIPompvjIWpivP7jqp2heyvomWnQvT80vb+vfmTTy1p5XuJn+2NS4iLdG8hiDqkge7HhvB6rDXwdjqoyV1NYFFu8Y0n/PaNjTM+BWOHrr4ILn8Hs9S3dw0UqULl8St7qZkIt/N0kV6GWdRXZAS7k6OG7bsa3MobY/re10uid8Dbry99cO5llj4qmANn5y+tUTHaXXdqMzFhW0BaxQUhS9S7Gy2dcEteQ+p5/srpFmrAtw8akxUBcEp8eaqHv8a2esduleuCnAJew76w0JPlXvMG6XJ1mFq8tISHfuPg3AVgfvLuOfIVQSWQ4uHff9UWJwaS6eV/z5IYmJPXAXT3DoVkr/6/1fzsebWAju7h2b6UIXFgeKlKrfmgfhZ2jLXxqXkcuLmPMb8HnaDlM45M2wlk/6bAxv9CosU9hBcxLJ75D8Jf8QoOGeV7W8Hi6jB8vC/G6XbiOvqfxFW+T5sbNrs6L7Mv3g/Zrf5m3VXz54HJKbLLb+KMhzev1aHgf9qOm8er9KWR/vtZ+A/jQw+phVBz3a7F/7/nekfirbTf/NvLwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOA/xT9l7EsPnR8WZAAAAABJRU5ErkJggg==" width="50%"alt="">           
+        </a>
+        <div class="navbar-links">
+            <a href="">Home</a>
+            <a href="">About Us</a>
+            <a href="">Services</a>
+            <a href="">Skill</a>
+            <a href="">Work</a>
+            <a href="">Pricing</a>
+            <a href="">Testimonial</a>
+        </div>
+        <a href="" class="lets-talk">Lets Talk</a>
+    </nav>
+
+    <div class="web-developer-container">
+        <div class="web-developer">
+            <h1>Hey! I am a web developer</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, totam magnam est eligendi vitae illo ex, commodi ad</p>
+            <div class="web-developer-links">
+                <a href="">LEARN MORE</a>
+                <a href="">HIRE ME</a>
+            </div>
+        </div>
+        <img class="my-profile" src="data:image/png;base64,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" alt="">
+    </div>
+
+
+</body>
+
+</html>
